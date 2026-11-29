@@ -104,8 +104,6 @@ Configuration is not the finish line. A lab is complete when the intended servic
 
     Build and understand VXLAN EVPN fabrics from the underlay through the overlay, endpoint learning, routing, and failure scenarios.
 
-    :material-progress-wrench: *Labs in development*
-
 </div>
 
 ## Lab Types
