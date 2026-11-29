@@ -1,18 +1,85 @@
+<div class="hero" markdown="1">
+
+<div class="hero__text" markdown="1">
+
+<p class="hero__eyebrow">CCIE Data Center · Hands-on labs</p>
+
 # Cisco Data Center Labs
 
-Hands-on technical labs for CCIE Data Center candidates, Data Center enthusiasts, and practicing engineers.
-
-Build real Data Center technologies from the ground up, verify how they operate, deliberately break them, troubleshoot the failures, and understand how the pieces work together.
-
-**Build it. Verify it. Break it. Troubleshoot it.**
-
-<div class="grid" markdown>
+Build real Data Center technologies from the ground up, **verify** how they operate, **break** them on purpose, and **troubleshoot** the failures.
 
 [Explore the Labs](#technology-domains){ .md-button .md-button--primary }
-[Start CCIE DC Practice](#preparing-for-ccie-data-center){ .md-button }
-[Choose Your Path](#who-are-these-labs-for){ .md-button }
+[Who It's For](#who-are-these-labs-for){ .md-button }
 
 </div>
+
+<div class="hero__art">
+<img src="assets/home-hero.jpg" alt="Cisco Nexus 9500 and MDS 9706 modular chassis">
+</div>
+
+</div>
+
+## Technology Domains
+
+<div class="grid cards" markdown>
+
+-   :material-hexagon-multiple-outline: **[ACI](aci/index.md)**
+
+    ---
+
+    Fabric bring-up, policy and segmentation, external connectivity, route sharing, Multi-Pod, Multi-Site, visibility, and Network as Code.
+
+    [Browse ACI labs →](aci/index.md)
+
+-   :material-router-network: **[VXLAN EVPN](vxlan-evpn/index.md)**
+
+    ---
+
+    Underlay, overlay, intra- and inter-VNI forwarding, NDFC-built fabrics, and Multi-Site, with packet-level verification.
+
+    [Browse VXLAN EVPN labs →](vxlan-evpn/index.md)
+
+-   :material-lan: **[NX-OS](nx-os/index.md)**
+
+    ---
+
+    Core Nexus switching: virtual port-channel, peer-keepalive, peer-link, and consistency verification.
+
+    [Browse NX-OS labs →](nx-os/index.md)
+
+-   :material-server: **[UCS & SAN](ucs-san/index.md)**
+
+    ---
+
+    Standalone UCS drills: service profiles and identity pools, with Fabric Interconnect, Fibre Channel, and SAN connectivity context.
+
+    [Browse UCS & SAN labs →](ucs-san/index.md)
+
+</div>
+
+## How the Labs Work
+
+<div class="grid cards" markdown>
+
+-   :material-hammer-wrench: **Build**
+
+    Configure the technology from a defined starting state.
+
+-   :material-check-decagram-outline: **Verify**
+
+    Prove the control plane, data plane, and expected services operate correctly.
+
+-   :material-bug-outline: **Break**
+
+    Introduce realistic faults or remove dependencies where appropriate.
+
+-   :material-magnify-scan: **Troubleshoot**
+
+    Use operational evidence to find the actual root cause.
+
+</div>
+
+Configuration is not the finish line. A lab is complete when the intended service works and you can prove why it works.
 
 ## Who Are These Labs For?
 
@@ -22,9 +89,7 @@ Build real Data Center technologies from the ground up, verify how they operate,
 
     ---
 
-    Build configuration speed, verification habits, and troubleshooting discipline across CCIE Data Center technologies through hands-on practice.
-
-    [Prepare for CCIE DC →](#preparing-for-ccie-data-center)
+    Build configuration speed, verification habits, and troubleshooting discipline across the CCIE Data Center technologies. The labs complement official Cisco training and do not reproduce the CCIE lab exam.
 
 -   :material-flask-outline: **Data Center Enthusiasts**
 
@@ -32,163 +97,38 @@ Build real Data Center technologies from the ground up, verify how they operate,
 
     Go beyond theory by building UCS, SAN, NX-OS, ACI, and VXLAN EVPN in realistic Data Center topologies.
 
-    [Explore Technologies →](#technology-domains)
-
 -   :material-server-network: **Data Center Professionals**
 
     ---
 
     Practice real implementation and troubleshooting scenarios while strengthening operational verification skills.
 
-    [Practice Real-World Scenarios →](#technology-domains)
-
 </div>
 
-## How These Labs Work
+## About the Author
 
-<div class="grid cards" markdown>
+<div class="author" markdown="1">
 
--   **Build**
+<div class="author__avatar">TM</div>
 
-    Configure the technology from a defined starting state.
+<div class="author__body" markdown="1">
 
--   **Verify**
+**Titus Majeza**
+<span class="author__role">CCIE Data Center #70877 · Cisco Senior Consulting Engineer</span>
 
-    Prove that the control plane, data plane, and expected services operate correctly.
+I'm a data center engineer who enjoys getting hands-on, figuring out how things work, and sharing what I learn along the way.
 
--   **Break**
+My work has taken me from designing and deploying data center networks to long ACI migration windows, troubleshooting outages, and recovering services under pressure. Each experience has shaped how I approach networking and the importance I place on understanding the fundamentals.
 
-    Introduce realistic faults or remove dependencies where appropriate.
+Today, I work in Cisco's Solution Validation Services, where I test and validate solutions to help customers identify risks before making changes in production. I'm also interested in how network automation can make that work more consistent and repeatable.
 
--   **Troubleshoot**
+I created these labs for engineers who learn best by doing. My approach is simple: build it, verify it, break it, troubleshoot it, and understand why it works. I hope they help you grow your skills and confidence, whether you're preparing for your CCIE or working on your next data center project.
 
-    Use operational evidence to identify the actual root cause.
-
--   **Restore**
-
-    Return the environment to the intended working state and prove recovery.
-
--   **Optimize**
-
-    Improve resilience, performance, convergence, efficiency, or operational simplicity based on what you observed.
+[:material-linkedin: LinkedIn](https://www.linkedin.com/in/titus-majeza/){ .md-button }
+[:material-certificate: Credly](https://www.credly.com/users/titus-majeza.56625192/badges){ .md-button }
+[:material-github: GitHub](https://github.com/TitusM/Cisco-Data-Center){ .md-button }
 
 </div>
-
-Configuration is not the finish line. A lab is complete when the intended service works and you can prove why it works.
-
-## Technology Domains
-
-<div class="grid cards" markdown>
-
--   :material-server: **[UCS & SAN](ucs-san/index.md)**
-
-    ---
-
-    Compute identity, service profiles, Fabric Interconnects, Fibre Channel, FCoE, zoning, NPV/NPIV, SAN connectivity, and boot-from-SAN workflows.
-
--   :material-lan: **[NX-OS](nx-os/index.md)**
-
-    ---
-
-    Core Nexus switching technologies including Layer 2, Layer 3, vPC, resiliency, and operational troubleshooting.
-
--   :material-hexagon-multiple-outline: **[ACI](aci/index.md)**
-
-    ---
-
-    Fabric deployment, policy, segmentation, external connectivity, routing, Multi-Pod, Multi-Site, visibility, and troubleshooting.
-
--   :material-router-network: **[VXLAN EVPN](vxlan-evpn/index.md)**
-
-    ---
-
-    Build and understand VXLAN EVPN fabrics from the underlay through the overlay, endpoint learning, routing, and failure scenarios.
-
-</div>
-
-## Lab Types
-
-The platform is built around four lab types, introduced progressively as content is published.
-
-`Guided Labs`
-: Connected, end-to-end exercises that build a technology or solution progressively.
-
-`Standalone Labs`
-: Focused exercises for drilling a particular technology, feature, or configuration task.
-
-`Troubleshooting Labs`
-: Environments that begin with a failure or are deliberately broken and require root-cause analysis.
-
-`Capstone Labs`
-: Outcome-driven scenarios with reduced guidance that combine multiple skills and technologies.
-
-## Built for the Lab. Valid in the Real World.
-
-The content is designed around the same questions engineers should ask in production environments:
-
-- What is the intended state?
-- What dependencies must exist?
-- How do I prove the configuration is operational?
-- What should normal behavior look like?
-- What breaks when a dependency fails?
-- What evidence identifies the root cause?
-- How do I restore and validate service?
-
-The goal is not to memorize configuration snippets. It is to understand the system well enough to deploy it, verify it, and troubleshoot it.
-
-## Engineering Principles
-
-<div class="grid cards" markdown>
-
--   **Outcome Driven**
-
-    Labs work toward an operational result rather than stopping when commands have been entered.
-
--   **Verification First**
-
-    Configuration tasks are paired with operational verification.
-
--   **Troubleshooting Focused**
-
-    Where appropriate, scenarios include deliberate failures and recovery.
-
--   **Real Topologies**
-
-    Technologies are presented in the context of actual Data Center architectures rather than isolated CLI examples.
-
--   **Official Documentation**
-
-    Technical concepts are grounded in official Cisco configuration and design documentation wherever possible.
-
--   **Production Mindset**
-
-    Labs teach dependencies, redundancy, failure domains, and operational impact — not just syntax.
-
-</div>
-
-## Preparing for CCIE Data Center?
-
-Use the labs to reinforce blueprint topics through configuration, verification, and troubleshooting rather than passive theory review.
-
-The platform is progressively expanding to provide:
-
-- blueprint-aligned labs
-- guided configuration
-- standalone drills
-- troubleshooting scenarios
-- reduced-guidance exercises
-- cross-technology scenarios
-
-These labs are intended to complement official Cisco training, documentation, and hands-on practice — not to replace them, and not to reproduce the CCIE lab exam itself.
-
-## Start Practicing
-
-<div class="grid" markdown>
-
-[UCS & SAN](ucs-san/index.md){ .md-button }
-[NX-OS](nx-os/index.md){ .md-button }
-[ACI](aci/index.md){ .md-button }
-[VXLAN EVPN](vxlan-evpn/index.md){ .md-button }
 
 </div>
 
