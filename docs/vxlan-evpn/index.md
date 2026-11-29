@@ -6,7 +6,3 @@
 - **[Building a VXLAN EVPN Fabric with Cisco NDFC](fabric-fundamentals.md)** — fabric creation, switch onboarding and role assignment, VRF and network creation, endpoint attachment, and EVPN route verification.
 - **[VXLAN BGP EVPN Fabric Bring Up Using NDFC – Single Site](single-site-ndfc.md)** — deploying a VXLAN BGP EVPN fabric from scratch using Nexus Dashboard Fabric Controller.
 - **[VXLAN BGP EVPN Multi-Site (CLI) Configuration and Verification](multi-site-cli.md)** — interconnecting multiple VXLAN BGP EVPN fabrics to extend Layer 2 and Layer 3 domains across sites.
-
-## Coming soon
-
-- VXLAN EVPN fabric configuration, troubleshooting, and automation (Infrastructure as Code using Ansible)

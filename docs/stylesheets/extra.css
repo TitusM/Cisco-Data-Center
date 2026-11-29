@@ -9,6 +9,17 @@
   }
 }
 
+/* Bold headings and sub-headings on every page.
+   Material renders h1/h2 light (300) and h3 regular (400) by default. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  font-weight: 700;
+}
+
 /* Homepage "Who Are These Labs For?" audience cards.
    Material's default .grid.cards uses auto-fit/minmax, which can pack
    unevenly (e.g. 2+1) for exactly three cards. Force a stable 3/2/1

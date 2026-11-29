@@ -78,8 +78,3 @@ This is a suggestion, not a requirement — jump straight to whichever lab you n
     - **[Introduction to Network as Code (NaC)](network-as-code.md)** · Guided Lab
 
 </div>
-
-## Coming soon
-
-- Initial fabric deployment via Nexus-as-Code
-- Remote Leaf topologies
