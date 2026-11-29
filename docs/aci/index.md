@@ -20,6 +20,7 @@ This is a suggestion, not a requirement — jump straight to whichever lab you n
 
     - **[Fabric Bring Up – from Scratch!](fabric-bring-up.md)** · Guided Lab
     - **[Virtual Port-Channel (vPC)](virtual-port-channel-vpc.md)** · Standalone Lab
+    - **[Configure NTP with Fabric-Wide Policy](ntp-fabric-wide-policy.md)** · Standalone Lab
 
 -   :material-shield-check-outline: **Policy & Segmentation**
 

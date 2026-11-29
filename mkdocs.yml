@@ -45,6 +45,7 @@ nav:
       - Fabric Foundation:
           - Fabric Bring Up – from Scratch!: aci/fabric-bring-up.md
           - Virtual Port-Channel (vPC): aci/virtual-port-channel-vpc.md
+          - Configure NTP with Fabric-Wide Policy: aci/ntp-fabric-wide-policy.md
       - Policy & Segmentation:
           - Contracts: aci/contracts.md
           - Endpoint Security Groups (ESGs): aci/endpoint-security-groups.md
